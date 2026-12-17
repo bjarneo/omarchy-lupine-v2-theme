@@ -1,8 +1,8 @@
 # Lupine v2 for Omarchy
 
-This light theme pairs the Lupine palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
+This light theme pairs the Lupine palette with four wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Ribbon, Spire, Pavilion, Cirrus](screenshots/gallery.webp)](screenshots/intros.mp4)
+[![Ribbon, Spire, Lupines, Cirrus](screenshots/gallery.webp)](screenshots/intros.mp4)
 
 [Watch the four intros together](screenshots/intros.mp4)
 
@@ -24,7 +24,7 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 | --- | --- | --- |
 | [Ribbon](backgrounds/1-ribbon.webp) | Translucent blue glass ribbons form a wave against white. | [Play](backgrounds/intros/1-ribbon.mp4) |
 | [Spire](backgrounds/2-spire.webp) | A cobalt glass tower rises from a misty city at dawn. | [Play](backgrounds/intros/2-spire.mp4) |
-| [Pavilion](backgrounds/3-pavilion.webp) | White stairs between curved blue and white walls lead toward the sea. | [Play](backgrounds/intros/3-pavilion.mp4) |
+| [Lupines](backgrounds/3-lupines.webp) | Dew on blue and violet lupines in a sunlit alpine meadow. | [Play](backgrounds/intros/3-lupines.mp4) |
 | [Cirrus](backgrounds/4-cirrus.webp) | A snowbound peak casts blue shadows above the clouds. | [Play](backgrounds/intros/4-cirrus.mp4) |
 
 Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
