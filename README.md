@@ -2,9 +2,7 @@
 
 This light theme pairs the Lupine palette with four wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Ribbon, Spire, Lupines, Cirrus](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Ribbon, Spire, Lupines, Cirrus](screenshots/gallery.webp)
 
 ## Install
 
